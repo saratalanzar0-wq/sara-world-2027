@@ -1,0 +1,198 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SARA.exe 💜</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 25px;
+  background: #0b0912;
+  color: #eee5ff;
+  font-family: monospace;
+}
+
+.container {
+  max-width: 750px;
+  margin: auto;
+}
+
+header {
+  text-align: center;
+  padding: 35px 10px;
+}
+
+h1 {
+  color: #c084fc;
+  font-size: 45px;
+  text-shadow: 0 0 20px #9333ea;
+}
+
+.subtitle {
+  color: #a78bfa;
+}
+
+.card {
+  background: #191426;
+  border: 1px solid #8b5cf6;
+  border-radius: 15px;
+  padding: 20px;
+  margin: 18px 0;
+  box-shadow: 0 0 15px #9333ea22;
+}
+
+h2 {
+  color: #c084fc;
+}
+
+.photo {
+  width: 100%;
+  max-width: 300px;
+  border-radius: 15px;
+  border: 2px solid #c084fc;
+  display: block;
+  margin: 15px auto;
+}
+
+/* PHOTO AREA */
+
+.photo-placeholder {
+  border: 2px dashed #a855f7;
+  border-radius: 15px;
+  padding: 35px 15px;
+  text-align: center;
+  color: #c084fc;
+}
+
+button {
+  background: #9333ea;
+  color: white;
+  border: none;
+  padding: 13px 20px;
+  border-radius: 9px;
+  font-family: monospace;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #c084fc;
+}
+
+#result {
+  color: #86efac;
+  min-height: 25px;
+}
+
+footer {
+  text-align: center;
+  color: #a78bfa;
+  padding: 25px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<header>
+  <p class="subtitle">SYSTEM ONLINE // 2027</p>
+  <h1>SARA.exe ♡</h1>
+  <p>Welcome to my digital universe.</p>
+  <p>Developer mode: ACTIVATED 💻</p>
+</header>
+
+<!-- MY PHOTO -->
+<div class="card">
+  <h2>01. The human behind the code</h2>
+
+  <!-- ADD YOUR PHOTO HERE -->
+  <div class="photo-placeholder">
+    <p>📷 YOUR PHOTO GOES HERE</p>
+    <p>Upload sara.jpg to your repository</p>
+  </div>
+
+</div>
+
+<div class="card">
+  <h2>02. About me</h2>
+  <p>Name: Sara ♡</p>
+  <p>Country: Algeria 🇩🇿</p>
+  <p>Major: Mathematics</p>
+  <p>Passion: Coding & problem solving</p>
+  <p>Current status: Building my future...</p>
+</div>
+
+<div class="card">
+  <h2>03. Brain.exe 🧠</h2>
+  <p>Mathematics: LOADED ✓</p>
+  <p>Creativity: RUNNING ✓</p>
+  <p>Big dreams: DETECTED ✓</p>
+  <p>Overthinking: TOO MANY TABS OPEN 💀</p>
+  <p>Sleep mode: SOMETIMES ACTIVE</p>
+</div>
+
+<div class="card">
+  <h2>04. Mathematical universe 📐</h2>
+  <p>∫ x² dx = x³/3 + C</p>
+  <p>A = PDP⁻¹</p>
+  <p>f(x) = x² - 4</p>
+  <p>Math is not just numbers. It's a whole universe.</p>
+</div>
+
+<div class="card">
+  <h2>05. Future loading... 🚀</h2>
+  <p>✓ Become better at coding</p>
+  <p>✓ Master mathematics</p>
+  <p>✓ Improve my English</p>
+  <p>✓ Make my dreams happen</p>
+</div>
+
+<div class="card">
+  <h2>06. Execute a random message</h2>
+
+  <button onclick="runCode()">
+    RUN SARA.exe ▶
+  </button>
+
+  <p id="result">Waiting for command...</p>
+</div>
+
+<footer>
+  Made with mathematics, code & curiosity ♡
+  <p>Developer: Sara</p>
+  <p>404: Ordinary mind not found.</p>
+</footer>
+
+</div>
+
+<script>
+function runCode() {
+
+  const messages = [
+    "Sara is debugging her life... 😂",
+    "Warning: Too many big dreams!",
+    "Math mode: ACTIVATED.",
+    "404: Boring personality not found.",
+    "Future developer detected!",
+    "Coffee + code + mathematics = Sara."
+  ];
+
+  const random = Math.floor(
+    Math.random() * messages.length
+  );
+
+  document.getElementById("result").innerText =
+    messages[random];
+}
+</script>
+
+</body>
+</html>
